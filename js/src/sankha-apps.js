@@ -36,6 +36,21 @@
         { id: "aruth",   name: "Aruth",   host: "aruth.sankhacooray.com",   url: "https://aruth.sankhacooray.com/",   icon: "https://aruth.sankhacooray.com/assets/icon.svg",   color: "#a7662f", desc: "The literary meaning of Sinhala songs, in English" },
         { id: "cadence", name: "Cadence", host: "cadence.sankhacooray.com", url: "https://cadence.sankhacooray.com/", icon: "https://cadence.sankhacooray.com/assets/icon.svg", color: "#6d4cf2", desc: "A playlist's keys, chords and tempo, grouped by vibe" }
       ]
+    },
+    food: {
+      label: "Sankha's food apps",
+      apps: [
+        { id: "food", name: "Food", host: "food.sankhacooray.com", url: "https://food.sankhacooray.com/", icon: "https://food.sankhacooray.com/icon.svg", color: "#d9902a", desc: "Food projects: drinks, cooking, local guides, safety and diet" },
+        { id: "mixlab", name: "MixLab", host: "mixlab.sankhacooray.com", url: "https://mixlab.sankhacooray.com/", icon: "https://mixlab.sankhacooray.com/icon.svg", color: "#6fae3c", desc: "Build a drink and see its taste, texture and nutrition" },
+        { id: "coffeelab", name: "Coffee Lab", host: "coffeelab.sankhacooray.com", url: "https://coffeelab.sankhacooray.com/", icon: "https://coffeelab.sankhacooray.com/icon.svg", color: "#8a5a33", desc: "Coffee drinks by taste, ratio and caffeine" },
+        { id: "cook", name: "cook", host: "cook.sankhacooray.com", url: "https://cook.sankhacooray.com/", icon: "https://cook.sankhacooray.com/icon.svg", color: "#4f7a2e", desc: "Recipes with times and quantities" },
+        { id: "umami", name: "Umami", host: "umami.sankhacooray.com", url: "https://umami.sankhacooray.com/", icon: "https://umami.sankhacooray.com/assets/icons/favicon.svg", color: "#c2571a", desc: "Check a cook before you start" },
+        { id: "rasa", name: "Rasa", host: "rasa.sankhacooray.com", url: "https://rasa.sankhacooray.com/", icon: "https://rasa.sankhacooray.com/icon.svg", color: "#d23a1b", desc: "The local dishes of Asia, country by country" },
+        { id: "durio", name: "Durio", host: "durio.sankhacooray.com", url: "https://durio.sankhacooray.com/", icon: "https://durio.sankhacooray.com/icon.svg", color: "#d9a22a", desc: "Durian seasons, varieties, prices and where to buy" },
+        { id: "safebite", name: "SafeBite", host: "safebite.sankhacooray.com", url: "https://safebite.sankhacooray.com/", icon: "https://safebite.sankhacooray.com/assets/icon.svg", color: "#2fb26f", desc: "Scan an ingredient label for allergens" },
+        { id: "trophe", name: "Trophe", host: "trophe.sankhacooray.com", url: "https://trophe.sankhacooray.com/", icon: "https://trophe.sankhacooray.com/icon.svg", color: "#e08600", desc: "Diet tracking" },
+        { id: "soundbites", name: "Soundbites", host: "soundbites.sankhacooray.com", url: "https://soundbites.sankhacooray.com/", icon: "https://soundbites.sankhacooray.com/assets/icons/favicon.svg", color: "#f85708", desc: "How sound changes the taste of food" }
+      ]
     }
   };
 

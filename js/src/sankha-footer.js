@@ -203,6 +203,7 @@
     return '<div class="scn-inner scn-line">' +
         '<span class="scn-left"><span class="scn-name">© ' + year + ' Sankha Cooray</span>' +
         (TAGLINE ? '<span class="scn-tag"> · ' + TAGLINE + '</span>' : '') + '</span>' +
+        '<span class="scn-mid"></span>' +
         '<span class="scn-right">' +
           (SHOW_NETWORK ? '<button type="button" class="scn-netbtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="' + UID + '" title="The sankhacooray.com network">' +
             svg(GRID_ICON, 13) + '<span>Network</span></button>' : '') +
@@ -238,7 +239,13 @@
   var CSS =
   '.scn-footer{background:transparent;font-family:inherit;-webkit-font-smoothing:antialiased;color:var(--scn-muted,currentColor);}' +
   '.scn-footer *,.scn-overlay *{box-sizing:border-box;}' +
-  '.scn-line{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;max-width:1080px;margin:0 auto;padding:14px 24px;font-size:13px;line-height:1.4;white-space:nowrap;}' +
+  '.scn-line{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;margin:0;padding:14px 28px;font-size:13px;line-height:1.4;white-space:nowrap;}' +
+  /* the suite's app chips (sankha-apps.js) sit in the middle of the line; on narrow screens they take a row above */
+  '.scn-mid{flex:1 1 auto;min-width:0;display:flex;justify-content:center;}' +
+  '.scn-mid:empty{display:none;}' +
+  '.scn-line.scn-has-mid{padding-top:8px;padding-bottom:8px;flex-wrap:wrap;}' +
+  '.scn-mid>#scn-apps{margin:0!important;min-height:0!important;flex:0 1 auto;min-width:0;white-space:normal;}' +
+  '@media(max-width:1180px){.scn-line.scn-has-mid .scn-mid{order:-1;flex-basis:100%;}}' +
   '.scn-left{min-width:0;overflow:hidden;text-overflow:ellipsis;}' +
   '.scn-name{color:var(--scn-dim,currentColor);}' +
   '.scn-right{display:inline-flex;align-items:center;gap:6px;flex:none;}' +
@@ -372,6 +379,16 @@
     }, true);
   }
 
+  // A suite app bar (<nav id="scn-apps">, filled by sankha-apps.js in any order) moves into the
+  // middle of the footer line, so the page keeps one bottom row instead of two.
+  function adoptApps(f) {
+    var apps = document.getElementById("scn-apps"), mid = f.querySelector(".scn-mid");
+    if (!apps || !mid || f.contains(apps)) return;
+    mid.appendChild(apps);
+    f.querySelector(".scn-line").classList.add("scn-has-mid");
+    try { window.dispatchEvent(new Event("resize")); } catch (e) {}
+  }
+
   function go() {
     try {
       if (document.getElementById("scn-footer-css") == null) {
@@ -390,6 +407,7 @@
       if (mount) mount.appendChild(f);
       else document.body.appendChild(f);
 
+      adoptApps(f);
       if (SHOW_NETWORK) { try { wireOverlay(f.querySelector(".scn-netbtn")); } catch (e) {} }
       applyTheme();
       watchTheme();

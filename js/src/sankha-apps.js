@@ -46,6 +46,18 @@
         { id: "rasa", name: "Rasa", host: "rasa.sankhacooray.com", url: "https://rasa.sankhacooray.com/", icon: "https://rasa.sankhacooray.com/icon.svg", color: "#d23a1b", desc: "The local dishes of Asia, country by country" },
         { id: "durio", name: "Durio", host: "durio.sankhacooray.com", url: "https://durio.sankhacooray.com/", icon: "https://durio.sankhacooray.com/icon.svg", color: "#d9a22a", desc: "Durian seasons, varieties, prices and where to buy" }
       ]
+    },
+    design: {
+      label: "Sankha's design tools",
+      apps: [
+        { id: "design",   name: "Design",   host: "design.sankhacooray.com",   url: "https://design.sankhacooray.com/",   icon: "https://design.sankhacooray.com/icon.svg",          color: "#d9442b", desc: "Studios, tools and apps for visual work" },
+        { id: "pixels",   name: "Pixels",   host: "pixels.sankhacooray.com",   url: "https://pixels.sankhacooray.com/",   icon: "https://pixels.sankhacooray.com/assets/icon.svg",   color: "#05a081", desc: "Search free stock photos, then batch-crop them into square tiles" },
+        { id: "helix",    name: "Helix",    host: "helix.sankhacooray.com",    url: "https://helix.sankhacooray.com/",    icon: "https://helix.sankhacooray.com/assets/icon.svg",    color: "#f07c3a", desc: "Lay out PDFs, preview the burn, send it to the laser" },
+        { id: "kerf",     name: "Kerf",     host: "kerf.sankhacooray.com",     url: "https://kerf.sankhacooray.com/",     icon: "https://kerf.sankhacooray.com/assets/icon.svg",     color: "#4f8fe8", desc: "Cut lines from a PDF, SVG or PLT, registered to the printed marks" },
+        { id: "tapeline", name: "Tapeline", host: "tapeline.sankhacooray.com", url: "https://tapeline.sankhacooray.com/", icon: "https://tapeline.sankhacooray.com/assets/icon.svg", color: "#d9a514", desc: "Design a label in the browser, print it on a Brother P-touch" },
+        { id: "ream",     name: "Ream",     host: "ream.sankhacooray.com",     url: "https://ream.sankhacooray.com/",     icon: "https://ream.sankhacooray.com/assets/icon.svg",     color: "#2c5ff0", desc: "Everyday printable sheets, one click to your printer" },
+        { id: "platen",   name: "Platen",   host: "platen.sankhacooray.com",   url: "https://platen.sankhacooray.com/",   icon: "https://platen.sankhacooray.com/assets/icon.svg",   color: "#8f5cff", desc: "Ink, status and head care for a flatbed UV printer, from a Mac" }
+      ]
     }
   };
 

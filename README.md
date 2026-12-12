@@ -79,7 +79,7 @@ To add an app to a suite (or a new suite), edit `SUITES` in
 `js/src/sankha-apps.js`, run `./build.sh`, push, then bump `?v=` on every site
 in that suite. The `suite-app-bar` Claude skill automates the whole round.
 
-Suites: **music** — Music hub, Conduct, Gamut, Aruth, Cadence. **food** — MixLab, Coffee Lab, Umami, Rasa, Durio (featured apps only).
+Suites: **music** — Music hub, Conduct, Gamut, Aruth, Cadence. **food** — MixLab, Coffee Lab, Umami, Rasa, Durio (featured apps only). **design** — Design hub, Pixels, Helix, Kerf, Tapeline, Ream, Platen.
 
 ### `sankha-contact.js`
 
